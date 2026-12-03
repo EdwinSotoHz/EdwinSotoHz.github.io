@@ -30,7 +30,7 @@ window.SITE_DATA = {
             background: "Selected background",
             education: "Education and Training",
             technicalDomain: "Technical domain",
-            allProjects: "All Projects",
+            allProjects: "Projects",
             selectedExperience: "Selected experience",
             experienceSub: "Professional journey",
             badges: "Badges and Credentials ↗",
@@ -199,7 +199,7 @@ window.SITE_DATA = {
             description: "Cisco & Huawei Networking Laboratory (Academic Experience). Implement network services and enterprise security.",
             tags: ["Networking", "Security"],
             image: "./assets/img/image.png",
-            link: "#",
+            link: "https://www.credly.com/users/edwin-ssh",
             linkLabel: "Read More"
         },
         {
